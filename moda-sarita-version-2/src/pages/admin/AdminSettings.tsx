@@ -163,7 +163,7 @@ export const AdminSettings = () => {
     setOpenRoleModal(true);
   };
 
-  const handleEditPayment = (method: PaymentMethod) => {
+  const handleEditPayment = (_method: PaymentMethod) => {
     setOpenPaymentModal(true);
   };
 
